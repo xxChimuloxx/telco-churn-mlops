@@ -1,0 +1,17 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+.cache/
+
+# DVC
+*.lock
+.dvc/tmp/
+
+# Data/Models (DVC controla .dvc)
+data/**/*
+!data/**/*.dvc
+models/**/*
+!models/**/*.dvc
