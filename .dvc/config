@@ -1,0 +1,7 @@
+[core]
+    remote = dagshub
+['remote "dagshub"']
+    url = https://dagshub.com/sebastian0900/telco-churn-mlops.dvc
+    auth = basic
+    user = sebastian0900
+    password = 3d11b70138724e8c7cf6d1dc9c43353aa7b9268d
